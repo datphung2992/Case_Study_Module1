@@ -1,0 +1,180 @@
+body {
+    background-color: #F5F7FA;
+    padding: 20px;
+}
+
+.header {
+    background: linear-gradient(135deg, #0F4C81, #1E88E5);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(15, 76, 129, 0.25);
+}
+
+.control-panel {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+button {
+    background-color: #0F4C81;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1E88E5;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #D6DCE5;
+    border-radius: 6px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #1E88E5;
+    box-shadow: 0 0 5px rgba(30, 136, 229, 0.3);
+}
+
+#main {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background-color: #0F4C81;
+    color: white;
+    padding: 12px;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #E5EAF0;
+}
+
+table tr:hover {
+    background-color: #F3F8FD;
+}
+
+img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #1E88E5;
+}
+
+h1, h2, h3 {
+    color: #0F4C81;
+}
+
+.footer {
+    color: #5F6B7A;
+}
+
+/* ===========================
+   FORM ĐĂNG NHẬP - ĐĂNG KÝ
+=========================== */
+
+.form-auth {
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.form-auth h2 {
+    margin-bottom: 20px;
+    color: #0F4C81;
+}
+
+.form-auth input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+.form-auth button {
+    width: 100%;
+}
+
+/* ===========================
+   NHÓM NÚT CHỨC NĂNG
+=========================== */
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.button-group button {
+    flex: 1;
+    min-width: 140px;
+}
+
+/* ===========================
+   Ô TÌM KIẾM
+=========================== */
+
+.search-section input {
+    margin-bottom: 10px;
+}
+
+/* ===========================
+   FORM THÊM - SỬA SINH VIÊN
+=========================== */
+
+#main input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+#main button {
+    margin-top: 10px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media screen and (max-width: 768px) {
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .button-group button {
+        width: 100%;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    img {
+        width: 50px;
+        height: 50px;
+    }
+
+}

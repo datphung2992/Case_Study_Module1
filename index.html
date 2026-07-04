@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản Lý Sinh Viên</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <h1>🎓 QUẢN LÝ SINH VIÊN</h1>
+    <p>Hệ thống quản lý thông tin sinh viên</p>
+  </div>
+
+  <div class="control-panel">
+
+    <div class="button-group">
+
+      <button onclick="hienThiHome()">
+        🏠 Home
+      </button>
+
+      <button onclick="hienThiFormTao()">
+        ➕ Thêm Sinh Viên
+      </button>
+
+      <button onclick="hienThiFormDangKy()">
+        📝 Đăng ký
+      </button>
+
+      <button onclick="hienThiFormDangNhap()">
+        🔐 Đăng nhập
+      </button>
+
+      <button onclick="dangXuat()">
+        🚪 Đăng xuất
+      </button>
+
+    </div>
+
+    <hr>
+    <br>
+
+    <div class="search-section">
+
+      <h3>🔍 Tìm kiếm theo tên</h3>
+
+      <input
+              type="text"
+              id="keyword"
+              placeholder="Nhập tên sinh viên..."
+              oninput="timKiemTheoTenGanDung()">
+
+      <div class="search-section">
+
+        <h3>🎂 Tìm kiếm theo tuổi</h3>
+
+        <input
+                type="number"
+                id="tuoiTu"
+                placeholder="Tuổi từ">
+
+        <input
+                type="number"
+                id="tuoiDen"
+                placeholder="Tuổi đến">
+
+        <button onclick="timKiemTheoKhoangTuoi()">
+
+          Tìm kiếm
+
+        </button>
+
+      </div>
+
+  </div>
+
+  <div id="main">
+
+    <h2>Danh sách sinh viên</h2>
+
+    <br>
+
+    <table>
+
+      <thead>
+
+      <tr>
+
+        <th>Ảnh</th>
+        <th>Họ tên</th>
+        <th>Tuổi</th>
+        <th>Lớp</th>
+        <th>Hành động</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+        <td>
+          <img src="https://i.pravatar.cc/150?img=1">
+        </td>
+
+        <td>Nguyễn Văn A</td>
+
+        <td>20</td>
+
+        <td>C0326I1</td>
+
+        <td>
+
+          <button>Sửa</button>
+
+          <button>Xóa</button>
+
+        </td>
+
+      </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <div class="footer">
+
+    <p>
+
+      © 2026 - Student Management System
+
+    </p>
+
+  </div>
+
+</div>
+
+<!-- Model Sinh viên -->
+<script src="Student.js"></script>
+
+<!-- Quản lý Sinh viên -->
+<script src="StudentManager.js"></script>
+
+<!-- Model User -->
+<script src="User.js"></script>
+
+<!-- Quản lý User -->
+<script src="UserManager.js"></script>
+
+<!-- Xử lý giao diện -->
+<script src="index.js"></script>
+
+</body>
+</html>
